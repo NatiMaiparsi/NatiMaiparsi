@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Natalia, FullStack Developer
 
 
-- 🌱 I’m currently learning TypeScript and Angular!
+Hi, I’m Natalia, a full-stack developer based in Córdoba, Argentina. I worked on Go microservices for shipping at Mercado Libre and built React and TypeScript features for CRM platforms. I’ve also worked with Node.js and NestJS on APIs and integrations.
 
 
 - Tech Skills!
