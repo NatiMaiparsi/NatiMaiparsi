@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="202" viewBox="0 0 900 202" role="img" aria-labelledby="title desc">
+<title id="title">Natalia Maiparsi</title><desc id="desc">Full Stack &amp; Backend Developer, Córdoba, Argentina</desc>
+<defs><linearGradient id="bg"><stop stop-color="#091426"/><stop offset="1" stop-color="#102b3b"/></linearGradient><linearGradient id="accent"><stop stop-color="#60dcff"/><stop offset="1" stop-color="#7aeb9f"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#a1d7ef" opacity=".19"/></pattern></defs>
+<rect x="1" y="1" width="898" height="200" rx="22" fill="url(#bg)" stroke="#2c4a60" stroke-width="2"/>
+<rect x="642" y="18" width="222" height="166" rx="18" fill="url(#dots)"/>
+<path d="M672 145h65l25-25h82M719 58h41l25 25h60M758 167h51l36-36" fill="none" stroke="url(#accent)" stroke-width="1.6" opacity=".75"/>
+<circle cx="672" cy="145" r="4" fill="#60dcff"/><circle cx="845" cy="83" r="4" fill="#7aeb9f"/><circle cx="719" cy="58" r="4" fill="#60dcff"/><circle cx="845" cy="131" r="4" fill="#7aeb9f"/>
+<rect x="48" y="40" width="57" height="4" rx="2" fill="url(#accent)"/>
+<text x="48" y="79" fill="#8ee7f4" font-family="ui-monospace, SFMono-Regular, monospace" font-size="17" font-weight="600" letter-spacing="2">SOFTWARE DEVELOPER</text>
+<text x="45" y="135" fill="#f3f8ff" font-family="system-ui, sans-serif" font-size="57" font-weight="750" letter-spacing="-2">Natalia Maiparsi</text>
+<text x="48" y="171" fill="#c9d8e8" font-family="system-ui, sans-serif" font-size="23">Full Stack &amp; Backend Developer · Córdoba, Argentina</text>
+</svg>
