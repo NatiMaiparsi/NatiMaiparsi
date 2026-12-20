@@ -1,38 +1,25 @@
-### Hi there 👋 I'm Natalia, FullStack Developer
-
+![Natalia Maiparsi · Full Stack & Backend Developer · Córdoba, Argentina](./profile-banner.svg)
 
 Hi, I’m Natalia, a full-stack developer based in Córdoba, Argentina. I worked on Go microservices for shipping at Mercado Libre and built React and TypeScript features for CRM platforms. I’ve also worked with Node.js and NestJS on APIs and integrations.
 
+## Tech stack
 
-- Tech Skills!
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>  
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>  
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>  
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  <img align="left" alt="Visual Studio Code" width="40" height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />  
-  <img align="left" alt="Git" width="40" height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-</p
-  
-******
-  
-### How to reach me 📫:
-   <p>
-      <a href="https://www.linkedin.com/in/natalia-maiparsi/">
-         <img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="Natalia" height="40" width="40">
-      </a> 
- <a align='right' href="mailto:nmaiparsi@gmail.com">
-         <img alt="Email" src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" height="40" width="40"/>
-      </a>  
-   </p>
-   
+![Go](https://img.shields.io/badge/Go-005E78?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-25693C?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-A91947?style=flat-square&logo=nestjs&logoColor=white)
+![React](https://img.shields.io/badge/React-174766?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-174F91?style=flat-square&logo=typescript&logoColor=white)
 
-<img  src="https://github-readme-stats.vercel.app/api?username=natimaiparsi" />  
-<img width="495px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=natimaiparsi" />  
+## Selected projects
 
+### PI-Countries
+
+A full-stack bootcamp project for exploring country data, with a React and Redux frontend and a Node.js/Express API backed by PostgreSQL.
+
+<a href="https://github.com/NatiMaiparsi/PI-Countries"><img src="https://raw.githubusercontent.com/NatiMaiparsi/PI-Countries/main/countries.png" width="650" alt="Typographic world map used as PI-Countries artwork"></a>
+
+[**View code →**](https://github.com/NatiMaiparsi/PI-Countries)
+
+## Contact
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/natalia-maiparsi/)
